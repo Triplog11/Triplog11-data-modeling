@@ -1,0 +1,175 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2F73B56B-7958-FB8B-9436-555D5A14EDE6" schemaObject="28DF9F4F-E1FF-5ADD-0AC5-AE851209928E" name="event">
+<createdBy>triplog</createdBy>
+<createdTime>2026-07-18 00:00:00 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="event_id" id="F8EEF06A-44C2-C10D-B8DC-8E8EC3136481">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<commentInRDBMS><![CDATA[축제 식별자]]></commentInRDBMS>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<dataTypeSize>19</dataTypeSize>
+<ownDataTypeParameters>19,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tourism_content_id" id="88E5785D-9A50-EE1F-55BB-8F5A97AAB5DB">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<dataTypeSize>19</dataTypeSize>
+<ownDataTypeParameters>19,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D2111111-1111-1111-1111-111111111103" referredColumn="B2111111-1111-1111-1111-111111111101"/>
+</associations>
+</Column>
+<Column name="event_start_date" id="62963455-CDE3-6067-07A2-66B3676FBF1D">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="event_end_date" id="4122B9B1-887A-06C6-CFA3-1B4A7A4F7E8B">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="event_place" id="2C56BF27-54C5-DE55-5D6C-3386A05135A2">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500</dataTypeSize>
+<ownDataTypeParameters>500,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="play_time" id="4B9472F1-B16A-F811-9941-924834984918">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500</dataTypeSize>
+<ownDataTypeParameters>500,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="age_limit" id="B2111111-1111-1111-1111-111111111401">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="usage_fee" id="B2111111-1111-1111-1111-111111111402">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT028</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="sponsor_name" id="B2111111-1111-1111-1111-111111111403">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="sponsor_telephone" id="B2111111-1111-1111-1111-111111111404">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="progress_type" id="B2111111-1111-1111-1111-111111111405">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="festival_type" id="B2111111-1111-1111-1111-111111111406">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="event_detail_data" id="26BA1946-49A0-F37B-6521-6096C4A31765">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT028</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0F33B7E2-0CDA-9EC9-A643-600FB2711D13" name="PRIMARYv4">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F8EEF06A-44C2-C10D-B8DC-8E8EC3136481"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C2111111-1111-1111-1111-111111111301" name="uk_event_tourism_content">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="88E5785D-9A50-EE1F-55BB-8F5A97AAB5DB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

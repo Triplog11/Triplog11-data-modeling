@@ -1,0 +1,71 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="128B41F0-A29C-0DC1-9B33-57120FB30057" schemaObject="28DF9F4F-E1FF-5ADD-0AC5-AE851209928E" name="landmark">
+<createdBy>triplog</createdBy>
+<createdTime>2026-07-18 00:00:00 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="landmark_id" id="C898926A-5F96-5AC4-EB15-84DDFF41C13D">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<commentInRDBMS><![CDATA[랜드마크 식별자]]></commentInRDBMS>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<dataTypeSize>19</dataTypeSize>
+<ownDataTypeParameters>19,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tourism_content_id" id="2DA9385D-1C12-9D1C-9AE4-20CF1687740C">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<commentInRDBMS><![CDATA[관광 콘텐츠 식별자]]></commentInRDBMS>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<dataTypeSize>19</dataTypeSize>
+<ownDataTypeParameters>19,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D2111111-1111-1111-1111-111111111102" referredColumn="B2111111-1111-1111-1111-111111111101"/>
+</associations>
+</Column>
+<Column name="landmark_name" id="E23D2983-F907-4B00-84AE-E6F17E2577E4">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<commentInRDBMS><![CDATA[서비스 표시명 오버라이드]]></commentInRDBMS>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="541BE984-42A8-895A-A42E-043A9F6651C9" name="PRIMARYv1">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C898926A-5F96-5AC4-EB15-84DDFF41C13D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="288B81DA-45DA-9772-4E6A-1ECC1A77FFF2" name="uk_landmark_tourism_content">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2DA9385D-1C12-9D1C-9AE4-20CF1687740C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

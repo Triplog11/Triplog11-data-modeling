@@ -1,0 +1,112 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3EE2A641-7969-D866-493B-1FEB9608DF54" schemaObject="28DF9F4F-E1FF-5ADD-0AC5-AE851209928E" name="region">
+<sourceConnName>triplog_mysql</sourceConnName>
+<sourceObjSchema>triplog_reverse</sourceObjSchema>
+<sourceObjName>region</sourceObjName>
+<createdBy>100gu</createdBy>
+<createdTime>2026-06-25 03:05:00 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="region_id" id="D6E130A6-2707-56F9-27BE-D9934F72028E">
+<sourceConnName>triplog_mysql</sourceConnName>
+<sourceObjSchema>region</sourceObjSchema>
+<sourceObjName>region_id</sourceObjName>
+<createdBy>100gu</createdBy>
+<createdTime>2026-06-25 03:05:00 UTC</createdTime>
+<commentInRDBMS><![CDATA[지역 식별자]]></commentInRDBMS>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<dataTypeSize>19</dataTypeSize>
+<ownDataTypeParameters>19,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="region_name" id="E890BF3F-E33D-4BFF-B777-FE091AC4FD41">
+<sourceConnName>triplog_mysql</sourceConnName>
+<sourceObjSchema>region</sourceObjSchema>
+<sourceObjName>region_name</sourceObjName>
+<createdBy>100gu</createdBy>
+<createdTime>2026-06-25 03:05:00 UTC</createdTime>
+<commentInRDBMS><![CDATA[지역 이름]]></commentInRDBMS>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="region_overview" id="F7EDF24A-0443-7C73-705F-DC4CEFE54997">
+<sourceConnName>triplog_mysql</sourceConnName>
+<sourceObjSchema>region</sourceObjSchema>
+<sourceObjName>region_overview</sourceObjName>
+<createdBy>100gu</createdBy>
+<createdTime>2026-06-25 03:05:00 UTC</createdTime>
+<commentInRDBMS><![CDATA[지역 설명]]></commentInRDBMS>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT028</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="legal_region_code" id="C2147B83-268C-8BFC-40D5-849DACE4B071">
+<sourceConnName>triplog_mysql</sourceConnName>
+<sourceObjSchema>region</sourceObjSchema>
+<sourceObjName>legal_region_code</sourceObjName>
+<createdBy>100gu</createdBy>
+<createdTime>2026-06-25 03:05:00 UTC</createdTime>
+<commentInRDBMS><![CDATA[법정동 시도 코드]]></commentInRDBMS>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="legal_district_code" id="B2111111-1111-1111-1111-111111111301">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<commentInRDBMS><![CDATA[법정동 시군구 코드]]></commentInRDBMS>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2DB620CD-94F7-F14E-F69A-73CEE3C56EEC" name="PRIMARYv8">
+<sourceConnName>triplog_mysql</sourceConnName>
+<sourceObjSchema>triplog_reverse</sourceObjSchema>
+<sourceObjName>PRIMARY</sourceObjName>
+<createdBy>100gu</createdBy>
+<createdTime>2026-06-25 03:05:00 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D6E130A6-2707-56F9-27BE-D9934F72028E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C2111111-1111-1111-1111-111111111302" name="uk_region_legal_code">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C2147B83-268C-8BFC-40D5-849DACE4B071"/>
+<colUsage columnID="B2111111-1111-1111-1111-111111111301"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

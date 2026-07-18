@@ -1,0 +1,129 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A2111111-1111-1111-1111-111111111112" schemaObject="28DF9F4F-E1FF-5ADD-0AC5-AE851209928E" name="tourism_content_image">
+<createdBy>triplog</createdBy>
+<createdTime>2026-07-18 00:00:00 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="tourism_content_image_id" id="B2111111-1111-1111-1111-111111111201">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<dataTypeSize>19</dataTypeSize>
+<ownDataTypeParameters>19,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tourism_content_id" id="B2111111-1111-1111-1111-111111111202">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<dataTypeSize>19</dataTypeSize>
+<ownDataTypeParameters>19,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D2111111-1111-1111-1111-111111111104" referredColumn="B2111111-1111-1111-1111-111111111101"/>
+</associations>
+</Column>
+<Column name="external_serial_number" id="B2111111-1111-1111-1111-111111111203">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="image_name" id="B2111111-1111-1111-1111-111111111206">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="original_image_url" id="B2111111-1111-1111-1111-111111111204">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>2048</dataTypeSize>
+<ownDataTypeParameters>2048,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="thumbnail_image_url" id="B2111111-1111-1111-1111-111111111205">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>2048</dataTypeSize>
+<ownDataTypeParameters>2048,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="copyright_type" id="B2111111-1111-1111-1111-111111111207">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="is_active" id="B2111111-1111-1111-1111-111111111208">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT034</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="C2111111-1111-1111-1111-111111111201" name="PRIMARYv21">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B2111111-1111-1111-1111-111111111201"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C2111111-1111-1111-1111-111111111202" name="uk_tourism_content_image_serial">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B2111111-1111-1111-1111-111111111202"/>
+<colUsage columnID="B2111111-1111-1111-1111-111111111203"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C2111111-1111-1111-1111-111111111203" name="fk_tourism_content_image_content">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B2111111-1111-1111-1111-111111111202"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

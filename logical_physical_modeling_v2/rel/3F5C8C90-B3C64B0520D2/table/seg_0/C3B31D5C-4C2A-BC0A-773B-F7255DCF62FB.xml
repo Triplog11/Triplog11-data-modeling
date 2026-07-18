@@ -1,0 +1,119 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C3B31D5C-4C2A-BC0A-773B-F7255DCF62FB" schemaObject="28DF9F4F-E1FF-5ADD-0AC5-AE851209928E" name="review">
+<createdBy>triplog</createdBy>
+<createdTime>2026-07-18 00:00:00 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="review_id" id="FAFCEA75-E225-872D-05EB-BB79E41ED4B9">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<dataTypeSize>19</dataTypeSize>
+<ownDataTypeParameters>19,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="users_id" id="BCC4C0CD-0914-9EB6-A820-E74F4BD9AD17">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>36</dataTypeSize>
+<ownDataTypeParameters>36,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E316363C-CF53-1742-21FB-2BD37E8BEDC1" referredColumn="757AF12A-CC41-BFDC-EFE8-A069D533F3AD"/>
+</associations>
+</Column>
+<Column name="tourism_content_id" id="20B0C142-CEBB-8F05-C8D0-D5E4FB23A090">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<dataTypeSize>19</dataTypeSize>
+<ownDataTypeParameters>19,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D2111111-1111-1111-1111-111111111105" referredColumn="B2111111-1111-1111-1111-111111111101"/>
+</associations>
+</Column>
+<Column name="review_title" id="920A4BA4-9C0F-DEC5-649B-48A2987150F4">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="review_content" id="DACC7296-7864-3C1B-39E1-A79481B306C2">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500</dataTypeSize>
+<ownDataTypeParameters>500,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="review_score" id="3C523FBA-9B99-7C39-2D7E-09F50F171E3E">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT022</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>12,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="review_point" id="AE29FDBB-0736-3839-05E3-0AE3669D2B8B">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F8B3D018-1FEA-CC54-C122-9BE62501566F" name="PRIMARYv26">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FAFCEA75-E225-872D-05EB-BB79E41ED4B9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F9E902E1-BC18-EFCA-B299-2DF6D31B2950" name="fk_review_users">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BCC4C0CD-0914-9EB6-A820-E74F4BD9AD17"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C2111111-1111-1111-1111-111111111501" name="fk_review_tourism_content">
+<createdTime>2026-07-18 11:23:25 UTC</createdTime>
+<ownerDesignName>logical_physical_modeling_v2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="20B0C142-CEBB-8F05-C8D0-D5E4FB23A090"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

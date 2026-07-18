@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="conceptual_modeling_v2" id="A4111111-1111-1111-1111-111111111111" version="3.5">
+<createdBy>100gu</createdBy>
+<createdTime>2026-06-15 04:18:48 UTC</createdTime>
+<ownerDesignName>conceptual_modeling_v2</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>A4111111-1111-1111-1111-111111111111</designId>
+</OSDM_Design>
